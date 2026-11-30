@@ -35,6 +35,19 @@
   .hero h1 .red { color:#cf2e3e; }
   .hero p { max-width:640px; margin:0 auto 12px; font-size:1.12rem; }
   .cta { margin-top:24px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .hero .wrap { max-width:1180px; }
+  .hero-row { display:flex; align-items:center; gap:28px; }
+  .hero-text { flex:1 1 auto; min-width:0; }
+  .hero-photo { flex:0 0 27%; }
+  .hero-photo img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:14px; border:1px solid #f3e3cd; box-shadow:0 10px 24px rgba(27,42,74,.14); display:block; }
+  .hero-photo.left img { transform:rotate(-2deg); object-position:68% 50%; }
+  .hero-photo.right img { transform:rotate(2deg); object-position:36% 50%; }
+  @media (max-width:900px){
+    .hero-row { flex-wrap:wrap; }
+    .hero-text { order:1; flex:1 1 100%; }
+    .hero-photo { order:2; flex:1 1 40%; }
+    .hero-photo img { aspect-ratio:1/1; transform:none; }
+  }
   .btn { display:inline-block; padding:13px 26px; border-radius:10px; font-weight:800; text-decoration:none; font-size:1rem; }
   .btn-red { background:#cf2e3e; color:#fff; }
   .btn-ghost { background:#fff; color:#1b2a4a; border:2px solid #1b2a4a; }
@@ -73,12 +86,18 @@
 
 <section class="hero">
   <div class="wrap">
+    <div class="hero-row">
+      <div class="hero-photo left"><img src="hero-pizzeria.jpg" alt="CandyBoxVending honor box filled with candy on a pizzeria counter"></div>
+      <div class="hero-text">
     <h1>CandyBoxVending is getting a <span class="red">fresh start</span></h1>
     <p>We're under new ownership and rebuilding the store from the ground up. The honor box starter kits, secured locations, and operator supplies you know are coming back — stocked, supported, and ready to ship.</p>
     <p>We're finalizing inventory now. The full store opens soon.</p>
     <div class="cta">
       <a class="btn btn-red" href="#notify">Get Notified at Launch</a>
       <a class="btn btn-ghost" href="mailto:support@candyboxvending.com">Contact Us</a>
+    </div>
+      </div>
+      <div class="hero-photo right"><img src="hero-barbershop.jpg" alt="CandyBoxVending honor box filled with candy at a barbershop checkout"></div>
     </div>
   </div>
 </section>
