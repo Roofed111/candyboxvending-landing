@@ -38,15 +38,15 @@
   .hero .wrap { max-width:1180px; }
   .hero-row { display:flex; align-items:center; gap:28px; }
   .hero-text { flex:1 1 auto; min-width:0; }
-  .hero-photo { flex:0 0 27%; }
-  .hero-photo img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:14px; border:1px solid #f3e3cd; box-shadow:0 10px 24px rgba(27,42,74,.14); display:block; }
+  .hero-photo { flex:0 0 29%; }
+  .hero-photo img { width:100%; height:auto; border-radius:14px; border:1px solid #f3e3cd; box-shadow:0 10px 24px rgba(27,42,74,.14); display:block; }
   .hero-photo.left img { transform:rotate(-2deg); object-position:68% 50%; }
   .hero-photo.right img { transform:rotate(2deg); object-position:36% 50%; }
   @media (max-width:900px){
     .hero-row { flex-wrap:wrap; }
     .hero-text { order:1; flex:1 1 100%; }
     .hero-photo { order:2; flex:1 1 40%; }
-    .hero-photo img { aspect-ratio:1/1; transform:none; }
+    .hero-photo img { transform:none; }
   }
   .btn { display:inline-block; padding:13px 26px; border-radius:10px; font-weight:800; text-decoration:none; font-size:1rem; }
   .btn-red { background:#cf2e3e; color:#fff; }
