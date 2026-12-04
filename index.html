@@ -96,6 +96,18 @@
   footer { background:#1b2a4a; color:#dfe6f2; padding:30px 0; font-size:.92rem; }
   footer .wrap { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
   footer a { color:#fff; }
+  #interest-vote[hidden], #interest-vote fieldset[hidden] { display:none; }
+  .interest-vote { margin-top:24px; padding-top:18px; border-top:1px solid #e4d0ba; }
+  .interest-vote fieldset { border:0; min-inline-size:0; }
+  .interest-vote legend { color:#1b2a4a; font-family:Fredoka,Nunito,sans-serif; font-size:1.23rem; line-height:1.25; }
+  .interest-vote p { margin:4px 0 12px; }
+  .interest-vote-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .interest-vote-options button { min-height:44px; padding:9px 10px; border:1px solid #b22434; border-radius:8px; color:#8c1d2b; background:#fff; font:800 .96rem/1.3 Nunito,Arial,sans-serif; cursor:pointer; }
+  .interest-vote-options button:hover { background:#fdeceb; }
+  .interest-vote-options button:focus-visible { outline:3px solid #1b2a4a; outline-offset:2px; }
+  .interest-vote [role="status"] { color:#1b2a4a; margin:8px 0 0; }
+  .interest-vote [role="status"]:empty { margin:0; }
+  @media (max-width:420px) { .interest-vote-options { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -191,6 +203,19 @@
         <p>Thinking about an honor box route? Our free worksheet walks through how the model works, scores your first 10 locations, and lays out the route math — print it and fill it in. Join the launch list below and it's yours.</p>
       </div>
       <div id="omnisend-embedded-v2-6afcf6d9153024bb79b568ec"></div>
+      <div class="interest-vote" id="interest-vote" hidden>
+        <fieldset aria-describedby="interest-vote-note">
+          <legend>What are you most interested in?</legend>
+          <p id="interest-vote-note">Optional. Pick one to help us plan the relaunch.</p>
+          <div class="interest-vote-options">
+            <button type="button" data-cbv-vote="cardboard">Cardboard boxes</button>
+            <button type="button" data-cbv-vote="acrylic">Locking acrylic boxes</button>
+            <button type="button" data-cbv-vote="stickers">Price stickers</button>
+            <button type="button" data-cbv-vote="locations">Help finding locations</button>
+          </div>
+        </fieldset>
+        <p id="interest-vote-status" role="status" aria-live="polite" tabindex="-1"></p>
+      </div>
     </div>
   </div>
 </section>
@@ -232,6 +257,7 @@
   });
 }());
 </script>
+<script src="/interest-vote.js"></script>
 <script type="text/javascript">
     window.omnisend = window.omnisend || [];
     omnisend.push(["brandID", "6af88c7a714bb4bfe9143353"]);
