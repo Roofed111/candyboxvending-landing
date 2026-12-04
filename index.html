@@ -11,6 +11,18 @@
 
 <meta name="p:domain_verify" content="fda5399d50785816fc8ef5b097280336"/>
 <meta name="description" content="CandyBoxVending is under new ownership and rebuilding. Honor box starter kits, secured locations, and operator supplies — opening soon.">
+<link rel="canonical" href="https://candyboxvending.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CandyBoxVending">
+<meta property="og:title" content="CandyBoxVending — Free Route Starter Worksheet">
+<meta property="og:description" content="Plan your first 10 honor box locations. Join the launch list for the free Route Starter Worksheet. Store opening soon.">
+<meta property="og:url" content="https://candyboxvending.com/">
+<meta property="og:image" content="https://candyboxvending.com/hero-pizzeria.jpg">
+<meta property="og:image:alt" content="CandyBoxVending honor box on a pizzeria counter">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CandyBoxVending — Free Route Starter Worksheet">
+<meta name="twitter:description" content="Plan your first 10 honor box locations. Join the launch list for the free Route Starter Worksheet. Store opening soon.">
+<meta name="twitter:image" content="https://candyboxvending.com/hero-pizzeria.jpg">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6XTMWM9LXR"></script>
 <script>
@@ -189,6 +201,32 @@
     <span><a href="mailto:support@candyboxvending.com">support@candyboxvending.com</a></span>
   </div>
 </footer>
+<!-- Record the launch form's primary conversion; never send form field values. -->
+<script id="cbv-launch-tracking">
+(function () {
+  var formId = '6afcf6d9153024bb79b568ec';
+  var sent = Object.create(null);
+  var eventNames = {
+    view: 'launch_form_view',
+    interaction: 'launch_form_interaction',
+    submit: 'sign_up'
+  };
+  window.addEventListener('omnisendForms', function (event) {
+    var detail = event && event.detail;
+    if (!detail || !detail.form || detail.form.id !== formId) return;
+    // Omnisend documents type in its listeners and eventName in its payload example.
+    var type = detail.type || detail.eventName;
+    if (!Object.prototype.hasOwnProperty.call(eventNames, type) || sent[type]) return;
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', eventNames[type], {
+      form_id: formId,
+      form_name: 'CBV launch list',
+      method: 'omnisend'
+    });
+    sent[type] = true;
+  });
+}());
+</script>
 <script type="text/javascript">
     window.omnisend = window.omnisend || [];
     omnisend.push(["brandID", "6af88c7a714bb4bfe9143353"]);
