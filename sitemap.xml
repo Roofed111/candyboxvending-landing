@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://candyboxvending.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://candyboxvending.com/stickers/</loc>
@@ -18,5 +18,17 @@
   </url>
   <url>
     <loc>https://candyboxvending.com/kids-first-business/</loc>
+  </url>
+  <url>
+    <loc>https://candyboxvending.com/route-calculator/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://candyboxvending.com/calculating-profit-margins-and-tracking-sales/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://candyboxvending.com/choosing-the-right-candy/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
